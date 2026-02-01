@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>For Ravi ❤️</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    .letter {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        width: 400px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .emoji {
+        font-size: 70px;
+        margin: 20px 0;
+    }
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    .buttons {
+        position: relative;
+        height: 100px;
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+        gap: 50px;
+        align-items: flex-start;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    #yes {
+        background: #ff4d6d;
+        color: white;
+    }
+
+    #no {
+        background: #ccc;
+        position: absolute;
+    }
+
+    .question {
+        font-size: 28px;
+        font-family: 'Comic Sans MS', 'Trebuchet MS', cursive;
+        color: #ff4d6d;
+        margin-bottom: 20px;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    .love-text {
+        font-size: 28px;
+        color: #ff4d6d;
+        margin-top: 20px;
+        display: none;
+        font-weight: bold;
+    }
+
+    .success-page {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        z-index: 1000;
+    }
+
+    .success-letter {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        width: 400px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .success-letter h2 {
+        font-size: 28px;
+        color: #ff4d6d;
+        margin-bottom: 20px;
+        font-weight: bold;
+    }
+
+    .success-letter .emoji {
+        font-size: 100px;
+        margin: 30px 0;
+    }
+
+    .success-message {
+        font-size: 22px;
+        font-family: 'Comic Sans MS', 'Trebuchet MS', cursive;
+        color: #ff4d6d;
+        line-height: 1.8;
+        margin: 20px 0;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="letter">
+    <h2>My cutu puchua</h2>
+
+    <p class="question">Will you be my Valentine? 💕</p>
+
+    <div class="emoji">💌</div>
+
+    <div class="buttons">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+    </div>
+
+    <div class="love-text" id="love">I love you ❤️</div>
+</div>
+
+<div class="success-page" id="successPage">
+    <div class="success-letter">
+        <h2>Yes! 💕</h2>
+        <div class="emoji">💑</div>
+        <p class="success-message">💕 I love you Mr. Ravi Ranjan 💕<br>Thanku for accepting my proposal 🎉✨</p>
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("no");
+    const yesBtn = document.getElementById("yes");
+    const loveText = document.getElementById("love");
+
+    // Position NO button on the right initially
+    noBtn.style.right = "0";
+    noBtn.style.top = "0";
+
+    noBtn.addEventListener("mouseenter", () => {
+        const x = Math.random() * 250;
+        const y = Math.random() * 40;
+        noBtn.style.left = x + "px";
+        noBtn.style.top = y + "px";
+        noBtn.style.right = "auto";
+    });
+
+    yesBtn.addEventListener("click", () => {
+        document.getElementById("successPage").style.display = "flex";
+        document.querySelector(".letter").style.display = "none";
+    });
+</script>
+
+</body>
+</html>
